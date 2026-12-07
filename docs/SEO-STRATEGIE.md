@@ -1,6 +1,6 @@
 # SEO-Strategie Klima-Monkey
 
-Stand: 03.11.2026. Grundlage: Search-Console-Auswertung 01.08.–31.10.2026 und Themenplanung.
+Stand: 03.11.2026, ergänzt 07.12.2026 (neue Hersteller, Energiemanagement). Grundlage: Search-Console-Auswertung 01.08.–31.10.2026 und Themenplanung.
 Bei jeder neuen Seite, jedem Seitentitel und jeder Meta-Description diese Datei beachten.
 
 ## Ausgangslage (Search Console, 01.08.–31.10.2026)
@@ -30,6 +30,8 @@ Die Titel sind Vorschläge, keine in der Search Console belegten Suchbegriffe.
    - Klimaanlage für mehrere Räume: Multisplit-Systeme
    - Split-Klimaanlage: Vorteile, Kosten und Installation
    - Klimaanlage nachrüsten: Das solltest du wissen
+   - Klimaanlagen-Hersteller im Vergleich: Bosch, Daikin, Mitsubishi, LG und Viessmann
+   - Mitsubishi Electric oder Mitsubishi Heavy Industries? Zwei Hersteller, ein Name
 2. **Wartung und Service** (hohe Priorität)
    - Klimaanlagen Wartung und Reinigung | Klima-Monkey
    - Klimaanlage reinigen: Warum regelmäßige Wartung wichtig ist
@@ -42,12 +44,15 @@ Die Titel sind Vorschläge, keine in der Search Console belegten Suchbegriffe.
    - Klimaanlage als Ergänzung zur Gasheizung
    - Luft-Luft-Wärmepumpe: Funktion und Vorteile
    - Wärmepumpe installieren lassen in Heilbronn
+   - Viessmann Wärmepumpe mit Klimaanlage kombinieren
 4. **Photovoltaik und Eigenverbrauch**
    - Photovoltaik kaufen und installieren lassen | Klima-Monkey
    - Photovoltaik mit Klimaanlage kombinieren
    - Klimaanlage mit Solarstrom betreiben
    - PV-Anlage: Kosten, Ertrag und Wirtschaftlichkeit
    - Photovoltaik und Wärmepumpe kombinieren
+   - Energiemanagement: PV, Wärmepumpe und Klimaanlage vernetzen (Seite /leistungen/energiemanagement, 07.12.2026)
+   - § 14a EnWG: Was gilt für Klimaanlagen und Wärmepumpen?
 5. **Dezentrale Lüftung**
    - Dezentrale Lüftungsanlage kaufen und installieren
    - Dezentrale Lüftung mit Wärmerückgewinnung
@@ -58,6 +63,7 @@ Die Titel sind Vorschläge, keine in der Search Console belegten Suchbegriffe.
    - Klimaanlage in Smart Home integrieren
    - Bosch Klimaanlage mit WLAN und App-Steuerung
    - Klimaanlage intelligent und energiesparend betreiben
+   - Klimaanlage ins Energiemanagement einbinden: SG Ready, EEBUS und Herstellersysteme
 7. **Regionale Seiten** (hohe Priorität)
    - Klimaanlagen Heilbronn – Beratung, Verkauf und Montage
    - Klimaanlagen in Flein und Umgebung
@@ -71,14 +77,35 @@ Die Titel sind Vorschläge, keine in der Search Console belegten Suchbegriffe.
 |---|---|
 | Lokale Landingpages | Eigene Seiten für Heilbronn, Flein, Neckarsulm usw. |
 | Kosten und Preise | Transparente Preisbeispiele |
-| Herstellervergleich | Bosch vs. Daikin vs. Mitsubishi |
+| Herstellervergleich | Bosch, Daikin, Mitsubishi Heavy Industries, Mitsubishi Electric, LG, Viessmann |
 | Förderung | Möglichkeiten, Voraussetzungen, technische Anforderungen |
 | Heizen mit Klimaanlage | Wirtschaftlichkeit, Verbrauch, Einsatz |
 | Wartung | Eigene Leistungsseite und Wartungsvertrag |
 | Referenzen | Echte Montagebilder und Kundenprojekte |
 | Ratgeber | Antworten auf typische Kundenfragen |
 | Photovoltaik | Verbindung PV, Klimaanlage und Eigenverbrauch |
+| Energiemanagement | Vernetzung aller Verbraucher, § 14a EnWG (seit 07.12.2026 eigene Seite, ausbauen) |
 | Lüftung | Eigener Themenbereich dezentrale Lüftung |
+
+## Hersteller (Stand 07.12.2026)
+
+Auf der Startseite stehen sechs Marken: Bosch, Mitsubishi Heavy Industries, Mitsubishi Electric, Daikin,
+LG und Viessmann. Suchbegriffe mit Markenname haben klare Kaufabsicht. Die Begriffe unten sind
+Vorschläge, nicht in der Search Console belegt; mit dem Search-Console-Export prüfen.
+
+| Marke | Mögliche Suchbegriffe | Wo einbauen |
+|---|---|---|
+| Bosch | Bosch Klimaanlage Heilbronn, Bosch Climate | Klimaanlagen, Herstellervergleich |
+| Daikin | Daikin Klimaanlage kaufen, Daikin Installateur Heilbronn | Klimaanlagen, Herstellervergleich |
+| Mitsubishi Heavy Industries | Mitsubishi Heavy Klimaanlage | Herstellervergleich |
+| Mitsubishi Electric | Mitsubishi Electric Klimaanlage, Mitsubishi Electric Fachbetrieb | Herstellervergleich, eigener Ratgeber (Verwechslung mit MHI) |
+| LG | LG Klimaanlage, LG Klimaanlage Installation | Klimaanlagen, Herstellervergleich |
+| Viessmann | Viessmann Wärmepumpe, Viessmann Energiemanagement | Energiemanagement, Wärmepumpen, Herstellervergleich |
+
+Umsetzung:
+- Ratgeber „Bosch, Daikin oder Mitsubishi?“ (`src/lib/ratgeber.ts`) um LG, Mitsubishi Electric und Viessmann erweitern, Titel und Meta-Description anpassen. Die URL behalten oder per 301 umleiten.
+- Markennamen nur dort nennen, wo Klima-Monkey die Geräte wirklich einbaut; keine Herstellerlogos oder Produktnamen als eigene Marke verwenden.
+- Produktnamen und Angaben der Hersteller vor dem Veröffentlichen auf den Herstellerseiten prüfen.
 
 ## Seitenstruktur (Zielbild)
 
@@ -92,7 +119,7 @@ Eine starke Hauptseite je Cluster mit Unterseiten, nicht eine Seite pro Keyword.
 ├── waermepumpen/
 ├── photovoltaik/ (pv-und-klimaanlage, pv-und-waermepumpe)
 ├── lueftungsanlagen/
-├── smart-home/
+├── smart-home/ (energiemanagement – vorerst /leistungen/energiemanagement)
 ├── standorte/ (klimaanlage-heilbronn, klimaanlage-flein, klimaanlage-chemnitz)
 └── ratgeber/
 ```
@@ -106,7 +133,7 @@ prüfen.
 
 1. Klimaanlagen Heilbronn – wichtigste Verkaufsseite stärken
 2. Klimaanlage Kosten – Kunden früh in der Kaufentscheidung abholen
-3. Bosch vs. Daikin – Hersteller- und Beratungskompetenz zeigen
+3. Herstellervergleich (alle sechs Marken) – Hersteller- und Beratungskompetenz zeigen
 4. Klimaanlage zum Heizen – Kombination mit bestehender Heizung
 5. Wartung – wiederkehrende Umsätze
 6. Referenzen – Vertrauen durch echte Projekte

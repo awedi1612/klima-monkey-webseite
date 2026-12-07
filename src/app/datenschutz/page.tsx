@@ -270,6 +270,30 @@ export default function DatenschutzPage() {
             </p>
           </div>
 
+          <div id="bildschutz" className="scroll-mt-24">
+            <h2 className="mb-2 font-display text-lg font-semibold text-foreground">
+              6a. Hinweis beim Speichern unserer Referenzfotos
+            </h2>
+            <p>
+              Die Fotos unserer Referenzen sind urheberrechtlich geschützt. Wenn Sie ein solches Foto
+              mit der rechten Maustaste anklicken, es mit der Maus ziehen oder auf dem Handy lange
+              darauf drücken, zeigen wir einen Urheberrechtshinweis an. Gleichzeitig sendet Ihr
+              Browser an unseren Webserver, welches Foto betroffen ist, auf welcher Seite, welche
+              Aktion es war, den Zeitpunkt sowie die grobe Geräteart, das Betriebssystem und den
+              Browser (abgeleitet aus der Browserkennung). Diese Angaben leiten wir über unser selbst
+              betriebenes Automatisierungssystem (n8n) als E-Mail an unser Postfach bei Microsoft 365
+              weiter.
+            </p>
+            <p className="mt-3">
+              Ihre IP-Adresse wird dabei nicht weitergegeben und nicht gespeichert; unser Webserver
+              nutzt sie nur kurz im Arbeitsspeicher, um mehrfache Meldungen zu begrenzen. Zweck ist
+              der Schutz unserer Bildrechte. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; unser
+              berechtigtes Interesse liegt darin, zu erfahren, ob unsere Fotos ohne Zustimmung
+              verwendet werden könnten. Die Benachrichtigungen löschen wir spätestens nach sechs
+              Monaten.
+            </p>
+          </div>
+
           <div>
             <h2 className="mb-2 font-display text-lg font-semibold text-foreground">
               7. Ihre Rechte

@@ -150,6 +150,9 @@ export function Footer() {
             <Link href="/datenschutz" className="hover:text-brand-link">
               Datenschutz
             </Link>
+            <Link href="/impressum#ki-hinweis" className="hover:text-brand-link">
+              KI-Hinweis
+            </Link>
             <CookieSettingsLink />
           </div>
         </Container>

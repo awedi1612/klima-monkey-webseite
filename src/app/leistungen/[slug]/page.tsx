@@ -24,6 +24,7 @@ import { services, siteConfig } from "@/lib/site-config";
 import { ratgeberFuer } from "@/lib/ratgeber";
 import { standorte } from "@/lib/standorte";
 import { referenzen } from "@/lib/referenzen";
+import { GeschuetztesBild } from "@/components/geschuetztes-bild";
 
 const conditionIcons: Record<string, LucideIcon> = {
   TrendingDown,
@@ -130,7 +131,11 @@ export default async function ServiceDetailPage({
               </div>
             )}
             <div className="rounded-3xl border border-border bg-background-card p-8">
-              <h2 className="font-display text-lg font-semibold">Das ist inklusive</h2>
+              <h2 className="font-display text-lg font-semibold">
+                {"featuresTitle" in service && service.featuresTitle
+                  ? service.featuresTitle
+                  : "Das ist inklusive"}
+              </h2>
               <ul className="mt-5 flex flex-col gap-3.5">
                 {service.features.map((feature) => (
                   <li key={feature} className="flex items-start gap-3 text-sm leading-relaxed">
@@ -224,6 +229,41 @@ export default async function ServiceDetailPage({
         </section>
       )}
 
+      {"abschnitte" in service &&
+        service.abschnitte.map((abschnitt, abschnittIndex) => (
+          <section
+            key={abschnitt.title}
+            className={`py-20 lg:py-28 ${abschnittIndex % 2 === 0 ? "bg-background-soft/50" : ""}`}
+          >
+            <Container>
+              <FadeIn>
+                <SectionHeading
+                  eyebrow={abschnitt.eyebrow}
+                  title={abschnitt.title}
+                  description={abschnitt.intro}
+                />
+              </FadeIn>
+              <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+                {abschnitt.punkte.map((punkt, index) => (
+                  <FadeIn key={punkt.title} delay={index * 0.05}>
+                    <div className="h-full rounded-3xl border border-border bg-background-card p-7">
+                      <h3 className="font-semibold">{punkt.title}</h3>
+                      <p className="mt-2 text-sm leading-relaxed text-foreground-muted">
+                        {punkt.text}
+                      </p>
+                    </div>
+                  </FadeIn>
+                ))}
+              </div>
+              {"hinweis" in abschnitt && abschnitt.hinweis && (
+                <p className="mt-8 max-w-3xl text-xs leading-relaxed text-foreground-muted">
+                  {abschnitt.hinweis}
+                </p>
+              )}
+            </Container>
+          </section>
+        ))}
+
       {"faq" in service && service.faq && (
         <section className="bg-background-soft py-20 lg:py-28">
           <Container>
@@ -292,13 +332,15 @@ export default async function ServiceDetailPage({
                 <FadeIn key={referenz.bild} delay={index * 0.05}>
                   <figure className="overflow-hidden rounded-2xl border border-border bg-background-card">
                     <div className="relative aspect-[4/5] w-full">
-                      <Image
-                        src={referenz.bild}
-                        alt={referenz.alt}
-                        fill
-                        sizes="(min-width: 1024px) 18rem, 45vw"
-                        className="object-cover"
-                      />
+                      <GeschuetztesBild bild={referenz.bild}>
+                        <Image
+                          src={referenz.bild}
+                          alt={referenz.alt}
+                          fill
+                          sizes="(min-width: 1024px) 18rem, 45vw"
+                          className="object-cover"
+                        />
+                      </GeschuetztesBild>
                     </div>
                     <figcaption className="px-4 py-3 text-sm">
                       <span className="font-medium">{referenz.titel}</span>

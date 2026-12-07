@@ -31,7 +31,7 @@ export const siteConfig = {
     facebook: "https://www.facebook.com/klimamonkey",
     instagram: "https://www.instagram.com/klimamonkey",
     tiktok: "https://www.tiktok.com/@klimamonkey",
-    youtube: "https://www.youtube.com/@klima-monkey",
+    youtube: "https://www.youtube.com/@klimamonkey",
     google: "https://www.google.com/maps/place/?q=place_id:ChIJVes0_kEvmEcRo6it2iMIerw",
     elf1880: "https://www.11880.com/branchenbuch/heilbronn-neckar/061356614B114008665/klima-monkey-ug.html",
   },
@@ -89,6 +89,11 @@ export const navItems: NavItem[] = [
         label: "Stromspeicher",
         href: "/leistungen/stromspeicher",
         description: "Batteriespeicher für maximale Energieunabhängigkeit",
+      },
+      {
+        label: "Energiemanagement",
+        href: "/leistungen/energiemanagement",
+        description: "PV, Speicher, Wärmepumpe & Klimaanlage vernetzen",
       },
     ],
   },
@@ -528,6 +533,181 @@ export const services = [
         question: "Ist ein Stromspeicher auch für den Notstromfall geeignet?",
         answer:
           "Optional bieten wir notstromfähige Speichersysteme an, die bei einem Netzausfall wichtige Verbraucher weiterversorgen können.",
+      },
+    ],
+  },
+  {
+    slug: "energiemanagement",
+    title: "Energiemanagement im Eigenheim",
+    shortTitle: "Energiemanagement",
+    icon: "Network",
+    metaTitle: "Energiemanagement: PV, Wärmepumpe und Klimaanlage vernetzen",
+    metaDescription:
+      "Wie ein Energiemanagementsystem Photovoltaik, Speicher, Wärmepumpe, Klimaanlage und Wallbox steuert: Funktion, Schnittstellen, § 14a EnWG und Systeme im Überblick.",
+    summary:
+      "Ein Energiemanagementsystem lässt PV-Anlage, Speicher und große Verbraucher zusammenarbeiten, damit Sie mehr eigenen Strom nutzen.",
+    heroText:
+      "PV-Anlage, Stromspeicher, Wärmepumpe, Klimaanlage und Wallbox arbeiten oft nebeneinander her. Ein Energiemanagementsystem verbindet sie: Es misst, wo Strom entsteht und wo er gebraucht wird, und schaltet Verbraucher dann ein, wenn eigener Strom da ist. Hier erklären wir herstellerneutral, wie das funktioniert und worauf Sie achten sollten.",
+    featuresTitle: "Auf einen Blick",
+    features: [
+      "Zeigt Erzeugung, Verbrauch, Speicher und Netzbezug in Echtzeit per App",
+      "Verschiebt flexible Verbraucher in Zeiten mit Solarstrom",
+      "Kann auf dynamische Stromtarife reagieren",
+      "Steuerung nach § 14a EnWG über ein gemeinsames Leistungslimit möglich",
+      "Hersteller-Komplettsysteme oder offene, herstellerübergreifende Lösungen",
+    ],
+    abschnitte: [
+      {
+        eyebrow: "So funktioniert es",
+        title: "Messen, vorhersagen, steuern",
+        intro:
+          "Ein Energiemanagementsystem, kurz EMS oder HEMS, sitzt meist im Zählerschrank. Es kennt die Stromflüsse im Haus und entscheidet nach Ihren Vorgaben, welches Gerät wann Strom bekommt.",
+        punkte: [
+          {
+            title: "Messen",
+            text: "Ein Energiezähler am Hausanschluss erfasst, wie viel Strom die PV-Anlage erzeugt, was im Haus verbraucht wird und was ins Netz fließt oder aus dem Netz kommt.",
+          },
+          {
+            title: "Vorhersagen",
+            text: "Viele Systeme beziehen Wetterprognosen ein und schätzen, wann wie viel Solarstrom kommt. So lässt sich zum Beispiel der Speicher gezielt laden.",
+          },
+          {
+            title: "Steuern",
+            text: "Flexible Verbraucher wie Wärmepumpe, Wallbox oder Heizstab laufen bevorzugt dann, wenn eigener Strom übrig ist. Prioritäten und Regeln legen Sie pro Gerät fest.",
+          },
+          {
+            title: "Anzeigen",
+            text: "In der App sehen Sie Erzeugung, Verbrauch, Ladezustand des Speichers, Eigenverbrauch und Autarkiegrad, meist auch rückwirkend.",
+          },
+        ],
+      },
+      {
+        eyebrow: "Eingebundene Geräte",
+        title: "Was ein Energiemanagement steuern kann",
+        intro:
+          "Sinnvoll ist die Einbindung vor allem bei Geräten, die viel Strom brauchen und deren Laufzeit sich verschieben lässt.",
+        punkte: [
+          {
+            title: "PV-Anlage und Wechselrichter",
+            text: "Die Quelle des eigenen Stroms. Das EMS liest die aktuelle Erzeugung aus, entweder direkt am Wechselrichter oder über den Energiezähler.",
+          },
+          {
+            title: "Stromspeicher",
+            text: "Speichert Überschüsse für den Abend. Mit dynamischem Stromtarif kann der Speicher bei Bedarf auch günstig aus dem Netz geladen werden.",
+          },
+          {
+            title: "Wärmepumpe und Warmwasser",
+            text: "Kann bei Solarstrom-Überschuss Puffer- oder Warmwasserspeicher etwas höher aufheizen und die Wärme für später speichern.",
+          },
+          {
+            title: "Klimaanlage",
+            text: "Kühlt im Sommer genau dann, wenn die Sonne den meisten Strom liefert. Ob und wie sich ein Gerät einbinden lässt, hängt von seinen Schnittstellen ab.",
+          },
+          {
+            title: "Wallbox",
+            text: "Lädt das E-Auto mit PV-Überschuss und achtet darauf, dass der Hausanschluss nicht überlastet wird, wenn gleichzeitig andere große Verbraucher laufen.",
+          },
+          {
+            title: "Haushaltsgeräte",
+            text: "Einige smarte Wasch- und Spülmaschinen lassen sich ebenfalls einbinden. Der Effekt ist hier kleiner als bei Wärmepumpe, Klimaanlage oder Wallbox.",
+          },
+        ],
+      },
+      {
+        eyebrow: "Schnittstellen",
+        title: "Wie die Geräte miteinander sprechen",
+        intro:
+          "Damit das EMS ein Gerät steuern kann, braucht beide eine gemeinsame Sprache. Bei der Planung prüfen wir, welche Schnittstellen Ihre vorhandenen und geplanten Geräte haben.",
+        punkte: [
+          {
+            title: "SG Ready",
+            text: "Label des Bundesverbands Wärmepumpe für Wärmepumpen mit einer genormten Schaltschnittstelle. Über zwei Kontakte wird zwischen Betriebszuständen gewechselt, etwa Normalbetrieb, verstärkter Betrieb bei Stromüberschuss oder begrenzte Leistung.",
+          },
+          {
+            title: "EEBUS",
+            text: "Offener Kommunikationsstandard, mit dem Energiemanager, Speicher, Wärmepumpen, Wallboxen, PV-Anlagen und Hausgeräte verschiedener Hersteller Daten austauschen können.",
+          },
+          {
+            title: "Herstellereigene Verbindungen",
+            text: "Komplettsysteme eines Herstellers sind untereinander fertig abgestimmt. Geräte anderer Hersteller lassen sich dann oft nur eingeschränkt oder über zusätzliche Gateways einbinden.",
+          },
+        ],
+      },
+      {
+        eyebrow: "§ 14a EnWG",
+        title: "Steuerbare Verbraucher und Netzentgelt",
+        intro:
+          "Seit dem 1. Januar 2024 müssen neue steuerbare Verbrauchseinrichtungen mit mehr als 4,2 kW Anschlussleistung vom Netzbetreiber gedimmt werden können. Dazu zählen laut Bundesnetzagentur Wallboxen, Wärmepumpen, Stromspeicher und auch Anlagen zur Raumkühlung, also Klimaanlagen.",
+        punkte: [
+          {
+            title: "Was der Netzbetreiber darf",
+            text: "Er darf den Strombezug dieser Geräte nur bei drohender Überlastung des Ortsnetzes vorübergehend drosseln. 4,2 kW stehen immer zur Verfügung, der normale Haushaltsstrom ist nicht betroffen.",
+          },
+          {
+            title: "Steuerung über das EMS",
+            text: "Statt jedes Gerät einzeln anzusteuern, kann der Netzbetreiber dem Energiemanagement ein gemeinsames Limit für den ganzen Anschluss vorgeben. Das EMS verteilt die Leistung selbst, eigener PV- und Speicherstrom wird dabei verrechnet.",
+          },
+          {
+            title: "Günstigeres Netzentgelt",
+            text: "Im Gegenzug sinkt das Netzentgelt für diese Geräte, je nach gewähltem Modul pauschal, über einen reduzierten Arbeitspreis mit eigenem Zähler oder zeitvariabel. Die Höhe legt Ihr Netzbetreiber fest.",
+          },
+        ],
+        hinweis:
+          "Quelle: Bundesnetzagentur, Steuerbare Verbrauchseinrichtungen (§ 14a EnWG). Für Anlagen, die vor dem 1. Januar 2024 in Betrieb gingen, gelten Übergangsregeln.",
+      },
+      {
+        eyebrow: "Systeme im Überblick",
+        title: "Zwei Wege: Komplettsystem oder offene Plattform",
+        intro:
+          "Am Markt gibt es grob zwei Ansätze. Beide haben ihre Berechtigung. Welcher passt, hängt davon ab, welche Geräte Sie schon haben und wie viel Sie später ergänzen wollen. Die Beispiele zeigen den Unterschied, eine Empfehlung für einen Hersteller ist damit nicht verbunden.",
+        punkte: [
+          {
+            title: "Beispiel Komplettsystem: Viessmann Energy Management",
+            text: "Teil der Plattform Viessmann One Base, bedient über die ViCare-App. Bindet Viessmann-Wärmepumpen der neuen Generation, den Stromspeicher Vitocharge VX3, Warmwasserspeicher und die Viessmann Charging Station ein. Wechselrichter anderer Hersteller sind über das Gateway Solar-Log Base Vi möglich, sofern dort gelistet. Voraussetzung sind ein Viessmann-Energiezähler und die Inbetriebnahme durch einen Fachpartner.",
+          },
+          {
+            title: "Beispiel offene Plattform: FENECON FEMS auf OpenEMS-Basis",
+            text: "Energiemanagement auf Grundlage der Open-Source-Software OpenEMS, im Großhandel unter anderem über die climacure GmbH erhältlich. Steuert Stromspeicher, PV, Wallboxen, Wärmepumpen und Heizstäbe, unterstützt dynamische Stromtarife, PV-Überschussladen und eine Steuerung nach § 14a EnWG.",
+          },
+          {
+            title: "Worauf es bei der Wahl ankommt",
+            text: "Welche Geräte sind schon vorhanden? Sind offene Standards wie EEBUS oder SG Ready unterstützt? Läuft die Steuerung lokal oder nur über eine Cloud? Fallen laufende Gebühren an, etwa für Tarif-Optimierung? Diese Fragen klären wir in der Beratung.",
+          },
+        ],
+        hinweis:
+          "Angaben nach den Herstellerseiten von Viessmann und climacure, Stand Dezember 2026. Funktionsumfang und kompatible Geräte ändern sich laufend, maßgeblich sind die aktuellen Herstellerangaben.",
+      },
+    ],
+    faq: [
+      {
+        question: "Lohnt sich ein Energiemanagementsystem?",
+        answer:
+          "Das hängt davon ab, wie viel Verbrauch sich zeitlich verschieben lässt. Mit PV-Anlage und Wärmepumpe, Klimaanlage oder E-Auto meist ja, denn jede selbst genutzte Kilowattstunde ist deutlich mehr wert als die Einspeisevergütung. Die Verbraucherzentrale nennt bei neuen Anlagen einen Vorteil von etwa 20 bis 30 Cent je selbst genutzter Kilowattstunde. Für einen Haushalt ohne große, flexible Verbraucher ist der Nutzen kleiner.",
+      },
+      {
+        question: "Was kostet ein Energiemanagementsystem?",
+        answer:
+          "Laut Verbraucherzentrale reicht die Spanne von einigen hundert Euro bis über 1.000 Euro, wenn PV, Speicher, Wärmepumpe, Wallbox und weitere Geräte eingebunden werden. Bei manchen Systemen kommen monatliche Gebühren hinzu, etwa für Cloud-Dienste oder die Optimierung mit dynamischen Tarifen. Was in Ihrem Fall anfällt, sagen wir Ihnen im Angebot.",
+      },
+      {
+        question: "Kann ich meine Klimaanlage in ein Energiemanagement einbinden?",
+        answer:
+          "Oft ja, aber nicht jedes Gerät hat dafür eine passende Schnittstelle, und nicht jedes Energiemanagement unterstützt jede Klimaanlage. Wir prüfen vor dem Kauf, welche Kombination funktioniert. Klimaanlagen mit mehr als 4,2 kW Anschlussleistung fallen außerdem unter § 14a EnWG.",
+      },
+      {
+        question: "Brauche ich dafür einen Smart Meter?",
+        answer:
+          "Für die reine Eigenverbrauchsoptimierung reicht der Energiezähler des Systems. Für dynamische Stromtarife brauchen Sie ein intelligentes Messsystem. Stromanbieter müssen solche Tarife seit 2025 anbieten.",
+      },
+      {
+        question: "Funktioniert das auch mit meiner vorhandenen PV-Anlage?",
+        answer:
+          "Meist ja. Entscheidend ist, ob das Energiemanagement Ihren Wechselrichter auslesen kann oder ob die Erzeugung über einen zusätzlichen Zähler gemessen wird. Bei Hersteller-Komplettsystemen sind Fremdgeräte teils nur über Gateways und nur bei gelisteten Modellen möglich.",
+      },
+      {
+        question: "Was passiert mit meinen Daten?",
+        answer:
+          "Viele Systeme speichern Messwerte in einer Cloud, um sie in der App anzuzeigen. Daten, die lokal im Haus verarbeitet werden, gelten als sicherer. Fragen Sie vor dem Kauf, wo die Daten liegen und ob die Steuerung auch ohne Internet weiterläuft.",
       },
     ],
   },

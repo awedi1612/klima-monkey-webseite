@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { FadeIn } from "@/components/fade-in";
 import { referenzen } from "@/lib/referenzen";
+import { GeschuetztesBild } from "@/components/geschuetztes-bild";
 
 export const metadata: Metadata = {
   title: "Referenzen – Klimaanlagen aus unseren Projekten",
@@ -33,13 +34,15 @@ export default function ReferenzenPage() {
               <FadeIn key={referenz.bild} delay={(index % 3) * 0.05}>
                 <figure className="flex h-full flex-col overflow-hidden rounded-3xl border border-border bg-background-card">
                   <div className="relative aspect-[4/5] w-full">
-                    <Image
-                      src={referenz.bild}
-                      alt={referenz.alt}
-                      fill
-                      sizes="(min-width: 1024px) 24rem, (min-width: 640px) 45vw, 90vw"
-                      className="object-cover"
-                    />
+                    <GeschuetztesBild bild={referenz.bild}>
+                      <Image
+                        src={referenz.bild}
+                        alt={referenz.alt}
+                        fill
+                        sizes="(min-width: 1024px) 24rem, (min-width: 640px) 45vw, 90vw"
+                        className="object-cover"
+                      />
+                    </GeschuetztesBild>
                   </div>
                   <figcaption className="p-6">
                     <span className="text-xs font-semibold uppercase tracking-wide text-brand-link">

@@ -1,4 +1,4 @@
-import { Snowflake, Sun, BatteryCharging, HandCoins, BadgePercent, CalendarClock, Wind, Wrench, type LucideIcon } from "lucide-react";
+import { Snowflake, Sun, BatteryCharging, HandCoins, BadgePercent, CalendarClock, Wind, Wrench, Network, type LucideIcon } from "lucide-react";
 
 const icons: Record<string, LucideIcon> = {
   Wrench,
@@ -9,6 +9,7 @@ const icons: Record<string, LucideIcon> = {
   BadgePercent,
   CalendarClock,
   Wind,
+  Network,
 };
 
 export function ServiceIcon({ name, className }: { name: string; className?: string }) {
