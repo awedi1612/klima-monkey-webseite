@@ -177,22 +177,31 @@
 }
 .schneeflocke {
   position: absolute;
-  top: -12px;
-  border-radius: 9999px;
-  background: #fff;
-  box-shadow: 0 0 4px rgba(120, 160, 200, 0.6);
+  top: -24px;
+  color: #fff;
+  /* bläulicher Schein, damit die Flocken auch auf weißem Grund sichtbar sind */
+  filter: drop-shadow(0 0 1.5px rgba(70, 120, 180, 0.75));
   animation-name: schnee-fallen;
   animation-timing-function: linear;
   animation-iteration-count: infinite;
   will-change: transform;
 }
+@keyframes kugel-schwingen {
+  0%, 100% { transform: rotate(-5deg); }
+  50% { transform: rotate(5deg); }
+}
+.kugel-schwingen {
+  transform-origin: top center;
+  animation: kugel-schwingen 3.6s ease-in-out infinite;
+}
 @keyframes schnee-fallen {
-  from { transform: translate3d(0, 0, 0); }
-  to { transform: translate3d(var(--drift, 0px), 105vh, 0); }
+  from { transform: translate3d(0, 0, 0) rotate(0deg); }
+  to { transform: translate3d(var(--drift, 0px), 105vh, 0) rotate(var(--drehung, 180deg)); }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .schneefall { display: none; }
+  .kugel-schwingen { animation: none; }
   .einblenden, .banner-rein, .schritt-rein, .wackeln-schweben, .wackeln, .balken-fuellen { animation: none; }
   .beim-scrollen { transform: none; transition: opacity 0.3s; }
 }
