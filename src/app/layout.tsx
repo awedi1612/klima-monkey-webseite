@@ -8,6 +8,7 @@ import { WhatsAppButton } from "@/components/whatsapp-button";
 import { GameFloatButton } from "@/components/game/game-float-button";
 import { CookieConsentProvider } from "@/components/cookie-consent";
 import { StatistikZaehler } from "@/components/statistik-zaehler";
+import { BetriebsferienBanner, Schneefall } from "@/components/winterzeit";
 import { siteConfig, services } from "@/lib/site-config";
 
 // Inter: ruhige, klare Grotesk im Stil von Apples SF Pro, für Fließtext und Überschriften
@@ -129,6 +130,7 @@ export default function RootLayout({
             >
               Zum Inhalt springen
             </a>
+            <BetriebsferienBanner />
             <Header />
             <main id="main-content" className="flex-1">
               {children}
@@ -139,6 +141,7 @@ export default function RootLayout({
               <GameFloatButton />
             </aside>
             <StatistikZaehler />
+            <Schneefall />
           </CookieConsentProvider>
         </ThemeProvider>
       </body>

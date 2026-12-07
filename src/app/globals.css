@@ -171,7 +171,28 @@
   from { width: 0%; }
 }
 
+/* Winterzeit: Hinweisbalken Betriebsferien und leichter Schneefall */
+.winter-banner {
+  background: linear-gradient(90deg, #0f2a44 0%, #1d4e7a 50%, #0f2a44 100%);
+}
+.schneeflocke {
+  position: absolute;
+  top: -12px;
+  border-radius: 9999px;
+  background: #fff;
+  box-shadow: 0 0 4px rgba(120, 160, 200, 0.6);
+  animation-name: schnee-fallen;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
+}
+@keyframes schnee-fallen {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(var(--drift, 0px), 105vh, 0); }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .schneefall { display: none; }
   .einblenden, .banner-rein, .schritt-rein, .wackeln-schweben, .wackeln, .balken-fuellen { animation: none; }
   .beim-scrollen { transform: none; transition: opacity 0.3s; }
 }
