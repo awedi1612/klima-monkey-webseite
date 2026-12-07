@@ -162,16 +162,20 @@ export default function HomePage() {
               )}
             </div>
             <GoogleRatingBadge className="mt-8" />
-            <div className="mt-8 flex flex-wrap items-center justify-center gap-3 rounded-2xl border border-border bg-background-card px-4 py-3 sm:w-fit sm:justify-start">
+            {/* Drei gleich breite Spalten: zwei Zeilen à drei Logos mit gleichen Abständen */}
+            <div className="mt-8 grid grid-cols-3 gap-3 rounded-2xl border border-border bg-background-card p-3 sm:w-fit">
               {herstellerLogos.map((logo) => (
-                <span key={logo.src} className="rounded-lg bg-white px-3 py-1.5">
+                <span
+                  key={logo.src}
+                  className="flex items-center justify-center rounded-lg bg-white px-2 py-1.5 sm:px-3"
+                >
                   <Image
                     src={logo.src}
                     alt={logo.alt}
                     width={logo.width}
                     height={logo.height}
                     unoptimized={logo.src.endsWith(".svg")}
-                    className="h-5 w-auto object-contain"
+                    className="h-5 w-auto max-w-full object-contain"
                   />
                 </span>
               ))}
