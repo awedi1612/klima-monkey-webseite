@@ -1,4 +1,5 @@
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
+import { zaehleEreignis } from "@/lib/statistik";
 
 export async function POST(request: Request) {
   const data = await request.json();
@@ -41,5 +42,6 @@ export async function POST(request: Request) {
     );
   }
 
+  after(() => zaehleEreignis("Newsletter"));
   return NextResponse.json({ ok: true });
 }

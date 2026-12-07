@@ -10,7 +10,7 @@ const schonGemeldet = new Set<string>();
 function melden(bild: string, art: Art) {
   if (schonGemeldet.has(bild)) return;
   schonGemeldet.add(bild);
-  const daten = JSON.stringify({ bild, art, seite: window.location.pathname });
+  const daten = JSON.stringify({ bild, art });
   if (!navigator.sendBeacon?.("/api/bildmeldung", daten)) {
     fetch("/api/bildmeldung", { method: "POST", body: daten, keepalive: true }).catch(() => {});
   }

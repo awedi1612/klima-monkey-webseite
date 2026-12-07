@@ -1,4 +1,5 @@
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
+import { zaehleEreignis } from "@/lib/statistik";
 
 // Anfragen aus dem Funnel und Rückrufwünsche gehen serverseitig an n8n; n8n legt sie in Monkey-Soft an.
 // So braucht der Browser keinen Zugriff auf den n8n-Server (kein CORS, Adresse und Besucher-IP bleiben intern).
@@ -82,5 +83,10 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Die Anfrage konnte nicht übermittelt werden." }, { status: 502 });
   }
 
+  const ereignis =
+    anfrage.anliegen === "Rückruf gewünscht"
+      ? "Rückruf"
+      : ({ klima: "Anfrage Klimaanlage", wartung: "Anfrage Wartung" } as Record<string, string>)[anfrage.art] ?? "Anfrage Sonstiges";
+  after(() => zaehleEreignis(ereignis));
   return NextResponse.json({ ok: true });
 }

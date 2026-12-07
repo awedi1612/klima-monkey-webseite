@@ -52,6 +52,36 @@ export default function DatenschutzPage() {
             </p>
           </div>
 
+          <div id="statistik" className="scroll-mt-24">
+            <h2 className="mb-2 font-display text-lg font-semibold text-foreground">
+              2a. Besucherstatistik
+            </h2>
+            <p>
+              Um zu sehen, welche Seiten gelesen werden und wie Besucher auf unsere
+              Webseite finden, führen wir eine eigene, einfache Statistik. Dafür
+              meldet Ihr Browser beim Aufruf einer Seite deren Adresse, die Seite,
+              von der Sie kamen (Referrer), und gegebenenfalls eine Kampagnenkennung
+              im Link (utm_source). Unser Server ergänzt Gerätetyp, Browser und
+              Betriebssystem aus der Browserkennung sowie Land und Stadt, die unser
+              Hoster Vercel grob aus der IP-Adresse ableitet.
+            </p>
+            <p className="mt-3">
+              Es werden keine Cookies gesetzt und nichts auf Ihrem Gerät gespeichert.
+              Ihre IP-Adresse speichern wir nicht. Um Besucher nicht doppelt zu
+              zählen, wird aus IP-Adresse, Browserkennung und Datum ein Prüfwert
+              gebildet, der sich täglich ändert und nicht auf Sie zurückgeführt
+              werden kann. Gespeichert werden ausschließlich zusammengefasste Zähler
+              je Tag (z. B. „Seite X wurde 12-mal aufgerufen“), kein Verlauf einzelner
+              Besucher. Die Zähler liegen in einer Datenbank des Anbieters Upstash,
+              Inc. mit Serverstandort Frankfurt am Main.
+            </p>
+            <p className="mt-3">
+              Rechtsgrundlage ist unser berechtigtes Interesse an der Verbesserung
+              unserer Webseite nach Art. 6 Abs. 1 lit. f DSGVO. Personenbezogene
+              Daten werden dabei nur für den Moment der Zählung verarbeitet.
+            </p>
+          </div>
+
           <div>
             <h2 className="mb-2 font-display text-lg font-semibold text-foreground">
               3. Anfrage-Formular und Rückruf
@@ -277,20 +307,18 @@ export default function DatenschutzPage() {
             <p>
               Die Fotos unserer Referenzen sind urheberrechtlich geschützt. Wenn Sie ein solches Foto
               mit der rechten Maustaste anklicken, es mit der Maus ziehen oder auf dem Handy lange
-              darauf drücken, zeigen wir einen Urheberrechtshinweis an. Gleichzeitig sendet Ihr
-              Browser an unseren Webserver, welches Foto betroffen ist, auf welcher Seite, welche
-              Aktion es war, den Zeitpunkt sowie die grobe Geräteart, das Betriebssystem und den
-              Browser (abgeleitet aus der Browserkennung). Diese Angaben leiten wir über unser selbst
-              betriebenes Automatisierungssystem (n8n) als E-Mail an unser Postfach bei Microsoft 365
-              weiter.
+              darauf drücken, zeigen wir einen Urheberrechtshinweis an. Gleichzeitig meldet Ihr
+              Browser unserem Webserver, welches Foto betroffen ist und welche dieser Aktionen es
+              war. Wir zählen das nur als Summe je Tag (z. B. „Foto X: 2-mal Rechtsklick“) in unserer
+              Besucherstatistik (siehe Abschnitt 2a) und erhalten einmal im Monat eine
+              zusammengefasste Übersicht.
             </p>
             <p className="mt-3">
-              Ihre IP-Adresse wird dabei nicht weitergegeben und nicht gespeichert; unser Webserver
-              nutzt sie nur kurz im Arbeitsspeicher, um mehrfache Meldungen zu begrenzen. Zweck ist
-              der Schutz unserer Bildrechte. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; unser
-              berechtigtes Interesse liegt darin, zu erfahren, ob unsere Fotos ohne Zustimmung
-              verwendet werden könnten. Die Benachrichtigungen löschen wir spätestens nach sechs
-              Monaten.
+              Ihre IP-Adresse wird dabei nicht gespeichert; unser Webserver nutzt sie nur kurz im
+              Arbeitsspeicher, um mehrfache Meldungen zu begrenzen. Zweck ist der Schutz unserer
+              Bildrechte. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse
+              liegt darin, zu erkennen, ob unsere Fotos häufig gespeichert werden und ohne Zustimmung
+              verwendet werden könnten.
             </p>
           </div>
 

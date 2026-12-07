@@ -1,4 +1,5 @@
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
+import { zaehleEreignis } from "@/lib/statistik";
 import { MAX_DATEI_BYTES, stellen } from "@/lib/stellen";
 
 // Bewerbungen gehen wie die Anfragen serverseitig an n8n (eigener Webhook, gleicher Header-Token).
@@ -84,5 +85,6 @@ export async function POST(request: Request) {
     return fehler("Die Bewerbung konnte nicht übermittelt werden.", 502);
   }
 
+  after(() => zaehleEreignis("Bewerbung"));
   return NextResponse.json({ ok: true });
 }

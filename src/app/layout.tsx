@@ -7,6 +7,7 @@ import { Footer } from "@/components/layout/footer";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 import { GameFloatButton } from "@/components/game/game-float-button";
 import { CookieConsentProvider } from "@/components/cookie-consent";
+import { StatistikZaehler } from "@/components/statistik-zaehler";
 import { siteConfig, services } from "@/lib/site-config";
 
 // Inter: ruhige, klare Grotesk im Stil von Apples SF Pro, für Fließtext und Überschriften
@@ -137,6 +138,7 @@ export default function RootLayout({
               <WhatsAppButton />
               <GameFloatButton />
             </aside>
+            <StatistikZaehler />
           </CookieConsentProvider>
         </ThemeProvider>
       </body>
