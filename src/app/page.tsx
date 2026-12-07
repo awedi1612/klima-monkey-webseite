@@ -110,8 +110,8 @@ const faqItems = [
 ];
 
 const herstellerLogos = [
-  { src: "/images/bosch-partner-logo.png", alt: "Bosch Partner", width: 140, height: 30 },
-  { src: "/images/mitsubishi-heavy-industries-logo.png", alt: "Mitsubishi Heavy Industries", width: 140, height: 37 },
+  { src: "/images/bosch-partner-logo.png", alt: "Bosch Partner", width: 1772, height: 288 },
+  { src: "/images/mitsubishi-heavy-industries-logo.png", alt: "Mitsubishi Heavy Industries", width: 715, height: 142 },
   { src: "/images/mitsubishi-electric-logo.svg", alt: "Mitsubishi Electric", width: 794, height: 242 },
   { src: "/images/daikin-logo.png", alt: "Daikin", width: 140, height: 30 },
   { src: "/images/lg-logo.svg", alt: "LG", width: 600, height: 275 },
@@ -175,7 +175,7 @@ export default function HomePage() {
                     width={logo.width}
                     height={logo.height}
                     unoptimized={logo.src.endsWith(".svg")}
-                    className="h-5 w-auto max-w-full object-contain"
+                    className="h-7 w-auto max-w-full object-contain"
                   />
                 </span>
               ))}
