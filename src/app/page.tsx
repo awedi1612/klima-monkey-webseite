@@ -95,7 +95,7 @@ const faqItems = [
   {
     question: "Welche Marken installiert Klima-Monkey?",
     answer:
-      "Wir arbeiten mit etablierten Premium-Marken wie Bosch Climate, Mitsubishi Heavy Industries und Daikin zusammen und wählen je nach Projekt die passenden Komponenten aus.",
+      "Wir arbeiten mit etablierten Premium-Marken wie Bosch Climate, Mitsubishi Heavy Industries, Mitsubishi Electric, Daikin, LG und Viessmann zusammen und wählen je nach Projekt die passenden Komponenten aus.",
   },
   {
     question: "Wie lange dauert die Installation einer Klimaanlage?",
@@ -107,6 +107,15 @@ const faqItems = [
     answer:
       "Je nach Projektart kommen unter anderem BAFA- und KfW-Förderungen infrage. Wir prüfen für jedes Projekt individuell, welche Förderungen aktuell möglich sind, und unterstützen bei der Antragstellung.",
   },
+];
+
+const herstellerLogos = [
+  { src: "/images/bosch-partner-logo.png", alt: "Bosch Partner", width: 140, height: 30 },
+  { src: "/images/mitsubishi-heavy-industries-logo.png", alt: "Mitsubishi Heavy Industries", width: 140, height: 37 },
+  { src: "/images/mitsubishi-electric-logo.svg", alt: "Mitsubishi Electric", width: 794, height: 242 },
+  { src: "/images/daikin-logo.png", alt: "Daikin", width: 140, height: 30 },
+  { src: "/images/lg-logo.svg", alt: "LG", width: 600, height: 275 },
+  { src: "/images/viessmann-logo.svg", alt: "Viessmann", width: 561, height: 122 },
 ];
 
 const featuredServices = services.filter((service) => "featured" in service && service.featured);
@@ -154,33 +163,18 @@ export default function HomePage() {
             </div>
             <GoogleRatingBadge className="mt-8" />
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3 rounded-2xl border border-border bg-background-card px-4 py-3 sm:w-fit sm:justify-start">
-              <span className="rounded-lg bg-white px-3 py-1.5">
-                <Image
-                  src="/images/bosch-partner-logo.png"
-                  alt="Bosch Partner"
-                  width={140}
-                  height={30}
-                  className="h-5 w-auto object-contain"
-                />
-              </span>
-              <span className="rounded-lg bg-white px-3 py-1.5">
-                <Image
-                  src="/images/mitsubishi-heavy-industries-logo.png"
-                  alt="Mitsubishi Heavy Industries"
-                  width={140}
-                  height={37}
-                  className="h-5 w-auto object-contain"
-                />
-              </span>
-              <span className="rounded-lg bg-white px-3 py-1.5">
-                <Image
-                  src="/images/daikin-logo.png"
-                  alt="Daikin"
-                  width={140}
-                  height={30}
-                  className="h-5 w-auto object-contain"
-                />
-              </span>
+              {herstellerLogos.map((logo) => (
+                <span key={logo.src} className="rounded-lg bg-white px-3 py-1.5">
+                  <Image
+                    src={logo.src}
+                    alt={logo.alt}
+                    width={logo.width}
+                    height={logo.height}
+                    unoptimized={logo.src.endsWith(".svg")}
+                    className="h-5 w-auto object-contain"
+                  />
+                </span>
+              ))}
             </div>
           </FadeIn>
 
