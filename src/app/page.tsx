@@ -110,7 +110,7 @@ const faqItems = [
 ];
 
 const herstellerLogos = [
-  { src: "/images/bosch-partner-logo.png", alt: "Bosch Partner", width: 1772, height: 288 },
+  { src: "/images/bosch-logo.svg", alt: "Bosch", width: 433, height: 97 },
   { src: "/images/mitsubishi-heavy-industries-logo.png", alt: "Mitsubishi Heavy Industries", width: 715, height: 142 },
   { src: "/images/mitsubishi-electric-logo.svg", alt: "Mitsubishi Electric", width: 794, height: 242 },
   { src: "/images/daikin-logo.png", alt: "Daikin", width: 140, height: 30 },
